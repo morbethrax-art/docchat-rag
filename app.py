@@ -129,4 +129,5 @@ with gr.Blocks(title="DocChat — chat with your documents") as demo:
     q.submit(answer, [q, chat, idx_state], [chat, q, sources])
 
 if __name__ == "__main__":
-    demo.launch()
+    # 0.0.0.0 + $PORT so it also runs on hosts like Render; locally it opens on http://127.0.0.1:7860
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
