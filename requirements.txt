@@ -1,0 +1,5 @@
+gradio>=5
+google-genai
+pypdf
+scikit-learn
+numpy
